@@ -4,9 +4,8 @@
   "version": "v1.0.4",
   "commit_sha": "482cb53e172c32cef1ac604520c377d1c864726e",
   "url": "https://github.com/rmeneely/update-yaml",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2",
-  "dependency_fingerprint": "sha256:beb31be0ed0592e2e07abb1db788de192d7e022eb8e426ab41b4a7ef43c3ab62"
+  "harden_agent_version": "2"
 }
